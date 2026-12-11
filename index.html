@@ -106,12 +106,12 @@ footer{text-align:center;padding:2rem;font-size:.8rem;color:#888}
 
 <div class="card"><h2>🌊 Onde ganhar XP</h2>
 <table style="width:100%;border-collapse:collapse">
-<tr style="border-bottom:1px solid #eee"><td>🧠 <a href="https://acarolmourad-commits.github.io/asf-quiz/">Quiz</a></td><td>Acerte perguntas sobre surf e cultura do mar</td></tr>
-<tr style="border-bottom:1px solid #eee"><td>📓 <a href="https://acarolmourad-commits.github.io/asf-diario/">Diário</a></td><td>Registre suas sessões e evolução</td></tr>
-<tr style="border-bottom:1px solid #eee"><td>🧘 <a href="https://acarolmourad-commits.github.io/asf-yoga/">Yoga</a> e <a href="https://acarolmourad-commits.github.io/asf-respira/">Respira</a></td><td>Complete práticas de bem-estar</td></tr>
-<tr style="border-bottom:1px solid #eee"><td>🌙 <a href="https://acarolmourad-commits.github.io/asf-mare/">Maré</a> e <a href="https://acarolmourad-commits.github.io/asf-previsao/">Previsão</a></td><td>Consulte as condições antes de entrar no mar</td></tr>
-<tr style="border-bottom:1px solid #eee"><td>🌱 <a href="https://acarolmourad-commits.github.io/asf-eco/">Eco</a></td><td>Ações de conscientização ambiental</td></tr>
-<tr><td>💜 <a href="https://acarolmourad-commits.github.io/asf-comunidade/">Comunidade</a></td><td>Conecte-se com outras surfistas</td></tr>
+<tr style="border-bottom:1px solid #eee"><td>🧠 <a href="https://quiz.asf.surf/">Quiz</a></td><td>Acerte perguntas sobre surf e cultura do mar</td></tr>
+<tr style="border-bottom:1px solid #eee"><td>📓 <a href="https://diario.asf.surf/">Diário</a></td><td>Registre suas sessões e evolução</td></tr>
+<tr style="border-bottom:1px solid #eee"><td>🧘 <a href="https://yoga.asf.surf/">Yoga</a> e <a href="https://respira.asf.surf/">Respira</a></td><td>Complete práticas de bem-estar</td></tr>
+<tr style="border-bottom:1px solid #eee"><td>🌙 <a href="https://previsao.asf.surf/">Maré</a> e <a href="https://previsao.asf.surf/">Previsão</a></td><td>Consulte as condições antes de entrar no mar</td></tr>
+<tr style="border-bottom:1px solid #eee"><td>🌱 <a href="https://eco.asf.surf/">Eco</a></td><td>Ações de conscientização ambiental</td></tr>
+<tr><td>💜 <a href="https://comunidade.asf.surf/">Comunidade</a></td><td>Conecte-se com outras surfistas</td></tr>
 </table>
 <p style="font-size:.8rem;color:#888;margin-top:.5rem">Cada app define quantos XP cada ação vale — explore todos para subir mais rápido!</p></div>
 
@@ -132,10 +132,10 @@ footer{text-align:center;padding:2rem;font-size:.8rem;color:#888}
 
 <div class="card" style="text-align:center"><h2>🚀 Comece agora</h2>
 <p>Pronta para ganhar XP? Escolha um app e dê o primeiro passo:</p>
-<p style="margin-top:.8rem"><a href="https://acarolmourad-commits.github.io/asf-quiz/"><button>🧠 Quiz do Dia</button></a>
-<a href="https://acarolmourad-commits.github.io/asf-diario/"><button style="margin-left:.5rem">📓 Registrar sessão</button></a></p></div>
+<p style="margin-top:.8rem"><a href="https://quiz.asf.surf/"><button>🧠 Quiz do Dia</button></a>
+<a href="https://diario.asf.surf/"><button style="margin-left:.5rem">📓 Registrar sessão</button></a></p></div>
 
-<div class="card"><h2>🌐 Ecossistema ASF</h2><p>Este app faz parte da constelação ASF — Associação de Surf Feminino. Ganhe XP aqui e veja seu progresso no <a href="https://acarolmourad-commits.github.io/asf-ranking/">ASF Ranking</a>. App principal: <a href="https://acarolmourad-commits.github.io/asf-app/">ASF App</a>.</p></div>
+<div class="card"><h2>🌐 Ecossistema ASF</h2><p>Este app faz parte da constelação ASF — Associação de Surf Feminino. Ganhe XP aqui e veja seu progresso no <a href="https://ranking.asf.surf/">ASF Ranking</a>. App principal: <a href="https://asf.surf/">ASF App</a>.</p></div>
 <section class="faq">
 <h2>Perguntas frequentes</h2>
 <details><summary>Como funciona o XP na rede ASF?</summary><p>Cada app da rede ASF (praias, previsão, mapa, treino, yoga etc.) distribui XP por ações como registrar sessões, completar checklists e estudar guias. O XP fica salvo no seu navegador.</p></details>
@@ -144,7 +144,7 @@ footer{text-align:center;padding:2rem;font-size:.8rem;color:#888}
 </section>
 </main>
 <div class="xp">⭐ XP: <span id="xp">0</span></div>
-<footer>ASF — Associação de Surf Feminino · Feito com 🌊 e 💜 · <a href="https://acarolmourad-commits.github.io/asf-app/">asf-app</a></footer>
+<footer>ASF — Associação de Surf Feminino · Feito com 🌊 e 💜 · <a href="https://asf.surf/">asf-app</a></footer>
 <script>
 const XP=()=>parseInt(localStorage.getItem('asf_xp')||'0');
 function addXP(n){localStorage.setItem('asf_xp',XP()+n);document.getElementById('xp').textContent=XP();}
@@ -155,7 +155,7 @@ const lvl=L.find(l=>x>=l[0]);document.getElementById('lvl').textContent='Nível 
 const idx=L.indexOf(lvl);
 if(idx>0){const nx=L[idx-1];const pct=Math.min(100,Math.round((x-lvl[0])/(nx[0]-lvl[0])*100));document.getElementById('bar').style.width=pct+'%';document.getElementById('next').textContent='Faltam '+(nx[0]-x)+' XP para '+nx[1];}else{document.getElementById('bar').style.width='100%';document.getElementById('next').textContent='Nível máximo alcançado! 👑';}
 </script>
-<footer style="text-align:center;padding:18px 12px;font-size:12px;color:#567;background:transparent">ASF — Associação de Surf Feminino · <a href="https://acarolmourad-commits.github.io/asf-app/privacidade.html" style="color:#00A8CC">Privacidade</a> · <a href="https://acarolmourad-commits.github.io/asf-app/cookies.html" style="color:#00A8CC">Cookies</a> · <a href="https://acarolmourad-commits.github.io/asf-app/termos-de-uso.html" style="color:#00A8CC">Termos</a></footer>
+<footer style="text-align:center;padding:18px 12px;font-size:12px;color:#567;background:transparent">ASF — Associação de Surf Feminino · <a href="https://asf.surf/privacidade.html" style="color:#00A8CC">Privacidade</a> · <a href="https://asf.surf/cookies.html" style="color:#00A8CC">Cookies</a> · <a href="https://asf.surf/termos-de-uso.html" style="color:#00A8CC">Termos</a></footer>
 <script src="https://acarolmourad-commits.github.io/asf-app/asf-network.js" defer></script>
 </body>
 </html>
